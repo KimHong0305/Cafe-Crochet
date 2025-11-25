@@ -1,0 +1,30 @@
+{
+  "name": "crochet-patterns",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "build": "nuxt build",
+    "dev": "nuxt dev",
+    "generate": "nuxt generate",
+    "preview": "nuxt preview",
+    "postinstall": "nuxt prepare",
+    "lint": "biome lint .",
+    "prepare": "husky && pnpm prepare-gitleaks",
+    "prepare-gitleaks": "curl -L https://git.teqnological.asia/frontend/teq-gitleak/-/raw/main/script.sh | bash",
+    "leaks": "gitleaks dir -v"
+  },
+  "dependencies": {
+    "@tailwindcss/vite": "^4.1.17",
+    "nuxt": "^4.2.1",
+    "tailwindcss": "^4.1.17",
+    "vue": "^3.5.25",
+    "vue-router": "^4.6.3"
+  },
+  "devDependencies": {
+    "@biomejs/biome": "^2.3.7",
+    "@commitlint/cli": "^20.1.0",
+    "@commitlint/config-conventional": "^20.0.0",
+    "husky": "^9.1.7",
+    "lint-staged": "^16.2.7"
+  }
+}

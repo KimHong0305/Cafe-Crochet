@@ -1,0 +1,4 @@
+{
+  "*.{ts,tsx,js}": ["pnpm leaks", "pnpm lint"],
+  "{.env,.env.*}": ["pnpm leaks"]
+}
